@@ -16,7 +16,7 @@ name = "ask"
 path = "src/main.rs"
 
 [dependencies]
-console = { version = "=0.16.6", default-features = false, features = ["std"] }
+console = { version = "=0.16.8", default-features = false, features = ["std"] }
 directories = "=6.0.0"
 futures-util = { version = "=0.3.34", default-features = false, features = ["std"] }
 libc = "=0.2.191"
